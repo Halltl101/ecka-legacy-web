@@ -2,9 +2,9 @@
 import React from 'react';
 import Navigation from '../components/Navigation';
 import Hero from '../components/Hero';
-import Thesis from '../components/Thesis';
-import RoyaltyAnatomy from '../components/RoyaltyAnatomy';
-import Gateways from '../components/Gateways';
+import About from '../components/About';
+import WhyPartner from '../components/WhyPartner';
+import RightsHolders from '../components/RightsHolders';
 import News from '../components/News';
 import Contact from '../components/Contact';
 import Footer from '../components/Footer';
@@ -14,9 +14,9 @@ const Index = () => {
     <div className="min-h-screen bg-background text-foreground">
       <Navigation />
       <Hero />
-      <Thesis />
-      <RoyaltyAnatomy />
-      <Gateways />
+      <About />
+      <WhyPartner />
+      <RightsHolders />
       <News />
       <Contact />
       
